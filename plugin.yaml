@@ -1,0 +1,5 @@
+name: project-diagnostics
+version: "1.1.0"
+description: Runs the project's own linter after each edit and reports new findings on the changed lines.
+provides_middleware:
+  - tool_execution
