@@ -2,6 +2,24 @@
 
 Hermes Agent extension. This repository tracks source and offline regression tests only; runtime settings, credentials, sessions, and state are not included.
 
+## Installation
+
+Requires [Hermes Agent](https://github.com/NousResearch/hermes-agent) 1.0 with the native plugin manager.
+
+```bash
+hermes plugins install isyuricunha/hermes-project-diagnostics --enable
+hermes plugins doctor project-diagnostics --ci
+```
+
+## Update and removal
+
+```bash
+hermes plugins update project-diagnostics
+hermes plugins disable project-diagnostics
+```
+
+Use the activation information printed by Hermes. Start a new session when required; restart an existing gateway only when idle if Hermes reports that it is necessary.
+
 ## Verification
 
 From this directory with Hermes 1.0 installed, run:
