@@ -1,6 +1,18 @@
 # Hermes Project Diagnostics
 
-Hermes Agent extension. This repository tracks source and offline regression tests only; runtime settings, credentials, sessions, and state are not included.
+Report new ESLint and Ruff findings on edited lines through native Hermes tool middleware.
+
+This repository tracks source and offline regression tests only; runtime settings, credentials, sessions, and state are not included.
+
+## Purpose and use cases
+
+Surface project-native lint findings while the agent is editing, rather than flooding it with unrelated pre-existing issues. Use installed linters and honor native workspace trust for project executables.
+
+Typical use cases:
+
+- Catch new JavaScript or TypeScript lint issues immediately after a patch.
+- Find Python lint regressions on lines changed by a file edit.
+- Work in a repository with existing lint debt without treating every old issue as a new regression.
 
 ## Installation
 
